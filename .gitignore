@@ -1,0 +1,7 @@
+.env
+data
+.ipynb_checkpoints
+lightning_logs
+run.sh
+notes.txt
+*.ipynb
